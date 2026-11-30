@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBSTETRI CARE 3D | Pembelajaran Kala III</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">OC</div><div><b>OBSTETRI CARE 3D</b><small>MIDWIFERY LEARNING</small></div></div>
+    <div class="side-label">MENU PEMBELAJARAN</div>
+    <button class="nav active" data-page="dashboard">⌂ <span>Dashboard</span></button>
+    <button class="nav" data-page="materi">▤ <span>Materi Kala III</span></button>
+    <button class="nav" data-page="anatomi">◉ <span>Anatomy Explorer</span></button>
+    <button class="nav" data-page="simulasi">✚ <span>Clinical Simulation</span></button>
+    <button class="nav" data-page="tutor">✧ <span>AI Midwifery Tutor</span></button>
+    <button class="nav" data-page="kuis">✓ <span>Kuis & Evaluasi</span></button>
+    <div class="sidebar-note"><b>Catatan pembelajaran</b><p>Media edukasi ini bukan pengganti supervisi klinis, pelatihan keterampilan, atau pedoman fasilitas kesehatan.</p></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">MEDIA PEMBELAJARAN KEBIDANAN</span><h1 id="pageTitle">Dashboard</h1></div><div class="top-pill"><span class="dot"></span> Prototipe pembelajaran</div></header>
+
+    <section class="page active" id="dashboard">
+      <div class="hero">
+        <div class="hero-copy"><span class="tag">MODUL PEMBELAJARAN • KALA III</span><h2>Memahami Kala III,<br><em>lebih visual dan interaktif.</em></h2><p>Pelajari proses pelepasan dan pengeluaran plasenta, prinsip manajemen kala III, serta evaluasi setelah plasenta lahir.</p><button class="primary" data-go="materi">Mulai pembelajaran <b>→</b></button></div>
+        <div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="organ">✚</div><div class="art-caption">OBSTETRI<br><b>CARE 3D</b></div></div>
+      </div>
+      <div class="section-head"><div><span class="eyebrow">AREA BELAJAR</span><h2>Jelajahi modul</h2></div><span class="muted">Fokus: Asuhan Kebidanan Kala III</span></div>
+      <div class="cards">
+        <button class="feature-card" data-go="materi"><span class="card-icon blue">▤</span><b>Materi Kala III</b><small>Konsep, fisiologi, tanda pelepasan plasenta, dan pemeriksaan.</small><span class="card-link">Buka materi →</span></button>
+        <button class="feature-card" data-go="anatomi"><span class="card-icon teal">◉</span><b>Anatomy Explorer</b><small>Kenali uterus, plasenta, tali pusat, dan selaput ketuban.</small><span class="card-link">Jelajahi anatomi →</span></button>
+        <button class="feature-card" data-go="simulasi"><span class="card-icon purple">✚</span><b>Clinical Simulation</b><small>Latihan mengambil keputusan dalam skenario pembelajaran.</small><span class="card-link">Mulai simulasi →</span></button>
+        <button class="feature-card" data-go="kuis"><span class="card-icon orange">✓</span><b>Kuis & Evaluasi</b><small>Uji pemahaman dengan soal pilihan ganda.</small><span class="card-link">Kerjakan kuis →</span></button>
+      </div>
+      <div class="notice"><b>Tujuan pembelajaran</b><p>Setelah mempelajari modul, mahasiswa diharapkan mampu menjelaskan fisiologi kala III, mengenali tanda pelepasan plasenta, menguraikan prinsip manajemen kala III, dan menjelaskan pemeriksaan plasenta serta pemantauan ibu.</p></div>
+    </section>
+
+    <section class="page" id="materi">
+      <div class="intro"><span class="tag">MODUL 01</span><h2>Materi Asuhan Kebidanan Kala III</h2><p>Pilih topik untuk membaca ringkasan pembelajaran.</p></div>
+      <div class="lesson-layout"><div class="lesson-list" id="lessonList"></div><article class="lesson-content" id="lessonContent"></article></div>
+    </section>
+
+    <section class="page" id="anatomi">
+      <div class="intro"><span class="tag">MODUL 02 • VISUALISASI</span><h2>Anatomy Explorer</h2><p>Kenali struktur yang berkaitan dengan proses kala III.</p></div>
+      <div class="anatomy-layout">
+        <div class="anatomy-stage"><div class="anatomy-visual" id="anatomyVisual"><div class="uterus"><div class="uterus-inner"></div><div class="placenta"></div><div class="cord"></div></div></div><div class="stage-controls"><button id="rotateBtn" class="secondary">↻ Putar ilustrasi</button><button id="resetRotate" class="secondary">Reset tampilan</button></div><small class="muted">Ilustrasi skematis 2D bergaya kedalaman—bukan model anatomi 3D diagnostik.</small></div>
+        <div class="anatomy-info"><h3>Struktur anatomi</h3><p class="muted">Pilih bagian untuk melihat keterangan.</p><div id="anatomyButtons"></div><div class="info-box" id="anatomyDescription">Pilih salah satu struktur anatomi di atas.</div></div>
+      </div>
+    </section>
+
+    <section class="page" id="simulasi">
+      <div class="intro"><span class="tag">MODUL 03 • LATIHAN KASUS</span><h2>Clinical Simulation</h2><p>Ikuti skenario pembelajaran kala III. Pilih respons paling tepat berdasarkan prinsip asuhan dan pedoman yang berlaku.</p></div>
+      <div class="simulation-card"><div class="sim-progress"><span id="simStepLabel">LANGKAH 1 DARI 5</span><div class="progress"><i id="simProgress"></i></div></div><h3 id="simTitle"></h3><p id="simScenario"></p><div id="simChoices" class="choices"></div><div id="simFeedback" class="feedback hidden"></div><div class="sim-actions"><button class="secondary" id="simRestart">Ulangi skenario</button><button class="primary" id="simNext" disabled>Langkah berikutnya →</button></div></div>
+    </section>
+
+    <section class="page" id="tutor">
+      <div class="intro"><span class="tag">MODUL 04 • ASISTEN BELAJAR</span><h2>AI Midwifery Tutor</h2><p>Prototipe tutor tanya-jawab berbasis materi ringkas. Belum terhubung ke Gemini API.</p></div>
+      <div class="chat-card"><div class="chat-head"><div class="avatar">AI</div><div><b>Midwifery Learning Assistant</b><small><span class="dot"></span> Mode demonstrasi lokal</small></div></div><div class="chat-messages" id="chatMessages"><div class="bubble bot">Halo! Saya dapat membantu menjelaskan konsep dasar kala III. Silakan tanyakan tentang fisiologi, tanda pelepasan plasenta, atau pemeriksaan plasenta.</div></div><div class="quick-prompts"><button class="chip" data-question="Apa tanda-tanda pelepasan plasenta?">Tanda pelepasan plasenta</button><button class="chip" data-question="Apa yang diperiksa setelah plasenta lahir?">Pemeriksaan plasenta</button></div><form id="chatForm" class="chat-form"><input id="chatInput" placeholder="Tulis pertanyaan tentang kala III..." autocomplete="off"><button class="primary">Kirim</button></form><small class="muted">Jawaban bersifat edukatif dan perlu diverifikasi dengan referensi serta dosen/pembimbing klinik.</small></div>
+    </section>
+
+    <section class="page" id="kuis">
+      <div class="intro"><span class="tag">MODUL 05 • EVALUASI</span><h2>Kuis Pemahaman Kala III</h2><p>Jawab 10 pertanyaan untuk mengukur pemahaman materi.</p></div>
+      <div class="quiz-card"><div class="quiz-top"><span id="quizCounter">SOAL 1 DARI 10</span><span class="muted">Pilihan ganda</span></div><div class="progress"><i id="quizProgress"></i></div><h3 id="quizQuestion"></h3><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" class="feedback hidden"></div><div class="quiz-actions"><button class="secondary" id="quizReset">Ulangi kuis</button><button class="primary" id="quizNext" disabled>Soal berikutnya →</button></div></div>
+    </section>
+    <footer>OBSTETRI CARE 3D <span>•</span> Prototipe edukasi kebidanan • Versi 0.1</footer>
+  </main>
+</div>
+<script src="js/app.js"></script>
+<script src="js/anatomy.js"></script>
+<script src="js/simulation.js"></script>
+<script src="js/quiz.js"></script>
+</body></html>
